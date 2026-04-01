@@ -559,7 +559,7 @@ function App() {
           <span role="img" aria-label="brain" className="icon-brain">
             🧠
           </span>{" "}
-          VocalVerse Using AI
+          VocalVerse AI
         </h1>
 
         {showHistory ? (

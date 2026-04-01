@@ -4,11 +4,12 @@
 body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
-  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #203a43);
+  background: linear-gradient(-45deg, #0a0b2b, #0c2056, #2b1a48, #331261);
   background-size: 400% 400%;
   animation: gradientMove 15s ease infinite;
   color: #ffffff; /* Ensure default text color is white */
 }
+
 
 .App {
   min-height: 100vh;
@@ -21,7 +22,7 @@ body {
 }
 
 .container {
-  background-color: rgba(255, 255, 255, 0.05);
+  background-color: rgba(255, 255, 255, 0.064);
   padding: 35px;
   border-radius: 25px;
   width: 100%; /* Make it fluid */
@@ -36,7 +37,7 @@ body {
   font-size: 2.5rem; /* Equivalent to 40px */
   font-weight: 800; /* Adjusted for Poppins */
   text-align: center;
-  color: #7ddfc3; /* A vibrant green similar to the translate button */
+  color: #ffffff; /* A vibrant green similar to the translate button */
   margin-bottom: 2rem; /* Equivalent to 32px */
   display: flex;
   align-items: center;
@@ -113,25 +114,25 @@ body {
 }
 
 .lang-row select:focus {
-  border-color: #7ddfc3;
+  border-color: #b17ddf;
 }
 
 /* --- IMPORTANT: Styles for dropdown options --- */
 .lang-row select option {
   /* Set a dark background and white text for the options themselves */
-  background-color: #203a43; /* A dark color that contrasts well with white text */
+  background-color: #2d2043; /* A dark color that contrasts well with white text */
   color: #ffffff; /* White text color for readability */
 }
 
 .lang-row select option:checked {
   /* Style for the currently selected option */
-  background-color: #2c5364; /* Slightly different background for selected */
+  background-color: #312c64; /* Slightly different background for selected */
   color: #7ddfc3; /* Highlight selected text */
 }
 
 .lang-row select option:hover {
   /* Style for options on hover (though browser support varies) */
-  background-color: #2c5364; /* Darker background on hover */
+  background-color: #312c64; /* Darker background on hover */
   color: #7ddfc3; /* Highlight text on hover */
 }
 /* --- END OF IMPORTANT STYLES --- */
@@ -159,11 +160,11 @@ body {
 }
 
 .translate-btn {
-  background-color: #7ddfc3;
+  background-color: #877ddf;
 }
 
 .translate-btn:hover {
-  background-color: #56cbb0;
+  background-color: #566acb;
   transform: translateY(-2px);
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
 }
@@ -244,7 +245,7 @@ body {
 }
 
 .speak-btn:hover {
-  background-color: #56cbb0;
+  background-color: #5e56cb;
   transform: scale(1.1);
 }
 
@@ -265,22 +266,26 @@ body {
 }
 
 .feature-menu button {
-  padding: 15px 10px; /* Increased padding */
+  padding: 15px 10px;
   font-size: 16px;
   font-weight: 600;
-  border-radius: 12px;
-  border: none;
-  background-color: #d8ecff;
-  color: #203a43;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.153);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
   cursor: pointer;
-  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-  letter-spacing: 0.5px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.5px;
+  box-shadow: 
+    0 8px 20px rgba(0, 0, 0, 0.3),
+    inset 0 1px 1px rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
 }
 
 .feature-menu button:hover {
